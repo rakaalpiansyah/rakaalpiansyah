@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="184" viewBox="0 0 300 184" preserveAspectRatio="none" font-family="Arial,sans-serif">
+<title>Google Play</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#131b13"/><stop offset="0.23" stop-color="#24311b"/><stop offset="1" stop-color="#151f17"/></linearGradient>
+<pattern id="stars" width="157" height="109" patternUnits="userSpaceOnUse">
+<path fill="#cbdf93" opacity=".34" d="M14 59h2v2h-2zM106 80h1v1h-1zM88 21h2v2h-2zM140 35h1v1h-1zM40 103h1v1h-1z"/>
+</pattern></defs>
+<rect width="100%" height="100%" fill="url(#sky)"/>
+<rect width="100%" height="100%" fill="url(#stars)"/>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .water {animation:ripple 3s steps(5) -2.0999999999999996s infinite alternate}
+  @keyframes ripple {from{opacity:.11}to{opacity:.3;transform:translateX(5px)}}
+}
+@media (max-width:140px) {
+  .icon {transform:translate(78px,20px) scale(3)}
+  text {display:none}
+}
+</style>
+<path class="water" opacity=".18" stroke="#c9eb61" stroke-width="3" d="M256 20h16 M228 80h8 M228 80h16 M272 90h12 M16 85h12 M52 10h16 M204 15h16 M284 35h16 M56 165h16 M84 25h12 M60 50h12 M288 25h4 M20 100h20 M224 70h12 M52 20h20 M28 15h4 M288 65h8 M228 30h4 M32 25h8 M60 120h20 M24 55h16 M276 160h8 M240 75h20 M264 10h4 M288 115h20 M264 80h20 M28 150h8 M288 40h24 M272 130h24 M256 115h4 M196 20h8 M184 5h8 M252 45h24 M8 85h24 M264 120h8 M44 140h20 M276 50h24 M32 15h20"/>
+<g class="icon" transform="translate(102 20) scale(2)">
+  <clipPath id="play"><path d="M9 10Q9 5 14 7L40 21Q44 24 40 27L14 41Q9 43 9 38Z"/></clipPath>
+  <g clip-path="url(#play)">
+    <path fill="#4285f4" d="M8 4h36v40H8z"/>
+    <path fill="#34a853" d="M8 5h37v19H27z"/>
+    <path fill="#ea4335" d="M8 43h37V24H27z"/>
+    <path fill="#fbbc04" d="M27 24l10-10 10 10-10 10z"/>
+  </g>
+</g>
+<text x="150" y="143" font-size="27" font-weight="700" fill="#f2f2ec" text-anchor="middle">Google Play</text>
+</svg>

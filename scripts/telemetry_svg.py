@@ -1,7 +1,8 @@
-"""Pure SVG renderer for the Midnight Slate & Sky-Blue 3D telemetry dashboard."""
+"""Pure SVG renderer for the portfolio 3D telemetry dashboard."""
 from __future__ import annotations
 
 from datetime import date
+from math import sqrt
 from pathlib import Path
 import re
 import sys
@@ -14,8 +15,6 @@ if str(ROOT_DIR) not in sys.path:
 from scripts.telemetry_metrics import TelemetryData, compute_telemetry_hash
 
 HASH_PATTERN = re.compile(r"<!--\s*telemetry-hash:\s*([0-9a-fA-F]{64})\s*-->")
-MONO_FONT = "'JetBrains Mono', 'Fira Code', 'Consolas', monospace"
-SANS_FONT = "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
 
 
 def extract_existing_hash(svg_text: str) -> str | None:
@@ -26,20 +25,6 @@ def extract_existing_hash(svg_text: str) -> str | None:
 
 def _plural(count: int, singular: str, plural: str) -> str:
     return f"{count:,} {singular if count == 1 else plural}"
-
-
-def _format_short_range(start_iso: str, end_iso: str) -> str:
-    if not start_iso or not end_iso:
-        return "NO ACTIVE STREAK"
-    s = date.fromisoformat(start_iso)
-    e = date.fromisoformat(end_iso)
-    s_lbl = s.strftime("%b %d").upper().replace(" 0", " ")
-    e_lbl = e.strftime("%b %d").upper().replace(" 0", " ")
-    if s == e:
-        return s_lbl
-    if s.year != e.year:
-        return f"{s_lbl} '{s.strftime('%y')} - {e_lbl} '{e.strftime('%y')}"
-    return f"{s_lbl} - {e_lbl}"
 
 
 def _resolve_grid_cells(days_52w: list[dict]) -> list[tuple[int, int, int]]:
@@ -62,165 +47,91 @@ def _resolve_grid_cells(days_52w: list[dict]) -> list[tuple[int, int, int]]:
     return cells
 
 
-def _bar_colors(count: int, max_count: int) -> tuple[str, str, str]:
-    if count <= 0 or max_count <= 0:
-        return ("#162032", "#111827", "#0d131f")
-    ratio = count / max_count
-    if ratio <= 0.25:
-        return ("#0284c7", "#0369a1", "#075985")
-    if ratio <= 0.65:
-        return ("#0ea5e9", "#0284c7", "#0369a1")
-    return ("#38bdf8", "#0ea5e9", "#0284c7")
+def _terrain(days: list[dict]) -> str:
+    cells = _resolve_grid_cells(days)
+    peak = max((count for _, _, count in cells), default=0)
+    result = []
+    for week, day, count in cells:
+        # A square-root scale keeps quiet days visible beside large bursts.
+        level = sqrt(count / peak) if peak else 0
+        h = round(5 + 125 * level)
+        x, y = 144 + 19 * week - 15 * day, 230 + 2 * week + 10 * day
+        top, left, right = ("#34392a", "#24281c", "#1c2016")
+        if count:
+            top = f"rgb({round(120+108*level)},{round(175+80*level)},25)"
+            left, right = "#799a0c", "#4a6208"
+        result.append(f"""<g class="day" transform="translate({x} {y-h})" stroke="#11120e" stroke-width=".8">
+<path fill="{left}" d="M-14 9l18 2v{h}l-18 -2Z"/>
+<path fill="{right}" d="M4 11l14 -9v{h}l-14 9Z"/>
+<path fill="{top}" style="animation-delay:{week*.085-7:.2f}s" d="M0 0l18 2 -14 9 -18 -2Z"/>
+</g>""")
+    return "\n".join(result)
 
 
-def _render_terrain(days_52w: list[dict]) -> str:
-    cells = _resolve_grid_cells(days_52w)
-    max_count = max((c[2] for c in cells), default=0)
-    parts: list[str] = []
-    for week_idx, day_idx, count in cells:
-        bx = round(140.0 + 20.0 * week_idx - 20.0 * day_idx, 2)
-        by = round(154.18 + 11.547 * week_idx + 11.547 * day_idx, 2)
-        top_c, left_c, right_c = _bar_colors(count, max_count)
-        if count <= 0:
-            parts.append(
-                f'<g transform="translate({bx:g} {by:g})">'
-                f'<rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" fill="{top_c}"/>'
-                f'<rect stroke="none" x="0" y="0" width="18" height="2.6" transform="skewY(30) scale(1 1.15)" fill="{left_c}"/>'
-                f'<rect stroke="none" x="0" y="0" width="18" height="2.6" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" fill="{right_c}"/>'
-                f'</g>'
-            )
-        else:
-            h = round(min(88.12, 5.24 + ((count - 1) / max(1, max_count - 1)) * 82.88), 2)
-            ty = round(by - (h - 2.6) * 1.1547, 2)
-            parts.append(
-                f'<g transform="translate({bx:g} {ty:g})">'
-                f'<animateTransform attributeName="transform" type="translate" values="{bx:g} {by:g};{bx:g} {ty:g}" dur="3s" repeatCount="1"/>'
-                f'<rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" fill="{top_c}"/>'
-                f'<rect stroke="none" x="0" y="0" width="18" height="{h:g}" transform="skewY(30) scale(1 1.15)" fill="{left_c}">'
-                f'<animate attributeName="height" values="2.6;{h:g}" dur="3s" repeatCount="1"/></rect>'
-                f'<rect stroke="none" x="0" y="0" width="18" height="{h:g}" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" fill="{right_c}">'
-                f'<animate attributeName="height" values="2.6;{h:g}" dur="3s" repeatCount="1"/></rect>'
-                f'</g>'
-            )
-    return "".join(parts)
-
-
-def _render_languages(data: TelemetryData) -> str:
-    if not data.languages:
-        return (
-            '<text x="22" y="72" fill="#64748b" '
-            f'font-family="{SANS_FONT}" font-size="12">No repository language telemetry available.</text>'
-        )
-    items = data.languages[:6]
-    top_pct = max((cat.percentage for cat in items), default=1)
-    rows: list[str] = []
-    for idx, cat in enumerate(items):
-        y = 56 + idx * 48
-        bar_w = max(6, round((cat.percentage / max(1, top_pct)) * 354)) if cat.percentage > 0 else 0
-        repo_lbl = "1 Repo" if cat.repo_count == 1 else f"{cat.repo_count} Repos"
-        rows.append(
-            f'''    <g transform="translate(22, {y})">
-      <circle cx="6" cy="8" r="4" fill="{cat.color}"/>
-      <text x="18" y="12" fill="#f1f5f9" font-family="{SANS_FONT}" font-size="12.5" font-weight="700">{escape(cat.name)}</text>
-      <text x="225" y="12" fill="#64748b" font-family="{MONO_FONT}" font-size="9.5" font-weight="500">{escape(repo_lbl)}</text>
-      <text x="416" y="12" text-anchor="end" fill="{cat.color}" font-family="{MONO_FONT}" font-size="11.5" font-weight="700">{cat.percentage}%</text>
-      <rect x="0" y="20" width="416" height="7" rx="3.5" fill="#0b0f17" stroke="#1e293b" stroke-width="0.8"/>
-      <rect x="0" y="20" width="{bar_w}" height="7" rx="3.5" fill="{cat.color}"/>
-      <text x="0" y="39" fill="#64748b" font-family="{SANS_FONT}" font-size="10.5">{escape(cat.subtitle)}</text>
-    </g>'''
-        )
-    return "\n".join(rows)
-
-
-def _render_card(
-    x: int,
-    width: int,
-    label: str,
-    value: str,
-    badge: str,
-    badge_color: str,
-    value_size: int = 18,
-) -> str:
-    badge_x = width - 20
-    return f'''    <g transform="translate({x}, 0)">
-      <rect x="0" y="0" width="{width}" height="66" rx="12" fill="#111827" stroke="#1e293b" stroke-width="1"/>
-      <text x="20" y="25" fill="#64748b" font-family="{MONO_FONT}" font-size="9.5" font-weight="600">{escape(label)}</text>
-      <text x="20" y="49" fill="#f8fafc" font-family="{SANS_FONT}" font-size="{value_size}" font-weight="800">{escape(value)}</text>
-      <text x="{badge_x}" y="48" text-anchor="end" fill="{badge_color}" font-family="{MONO_FONT}" font-size="10.5" font-weight="700">{escape(badge)}</text>
-    </g>'''
+def _text(x, y, value, size=24, color="#f2f2ec", anchor="start", weight=400):
+    return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" '
+            f'text-anchor="{anchor}" font-weight="{weight}">{escape(str(value))}</text>')
 
 
 def render_telemetry_svg(data: TelemetryData, synced_label_wib: str) -> str:
-    """Render the complete 1200x540 Midnight Slate & Sky-Blue telemetry SVG."""
-    data_hash = compute_telemetry_hash(data)
-    terrain_markup = _render_terrain(data.days_52w)
-    langs_markup = _render_languages(data)
+    lime, muted = "#d2ff00", "#c3c8b6"
+    days = data.days_52w
+    streak = data.streak
+    peak = max(days, key=lambda d: d["contributionCount"], default=None)
+    period = ""
+    if days:
+        start, end = (date.fromisoformat(d["date"]) for d in (days[0], days[-1]))
+        period = f"{start:%d %b %Y} – {end:%d %b %Y}"
+    parts = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" preserveAspectRatio="none" font-family="Arial, sans-serif">
+<!-- telemetry-hash: {compute_telemetry_hash(data)} -->
+<title>GitHub activity · {data.total_contributions_52w:,} contributions · {period}</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {{
+.day path:last-child {{ animation: shine 7s linear infinite }}
+@keyframes shine {{ 0%,94%,100% {{filter:brightness(1)}} 97% {{filter:brightness(1.65)}} }}
+}}
+</style>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#151f17"/><stop offset=".3" stop-color="#2b371e"/>
+    <stop offset=".5" stop-color="#151f17"/><stop offset="1" stop-color="#111912"/>
+  </linearGradient>
+  <pattern id="stars" width="167" height="91" patternUnits="userSpaceOnUse">
+    <path stroke="#edffc2" stroke-width="2" d="M9 13h2M39 72h3M114 27h2M160 85h2"/>
+  </pattern>
+</defs>
+<rect width="1200" height="880" fill="url(#sky)"/>
+<rect y="12" width="1200" height="308" fill="url(#stars)" opacity=".27"/>
+<path fill="#11160f" opacity=".5" d="M0 237h28v-10h43v-19h37v-12h34v16h28v10h37v7h58v-13h32v-11h33v-9h50v-15h39v14h23v13h32v12h57v16h31v20h37v-15h61v-12h30v-13h38v-12h39v-8h21v14h47v17h50v18h46v12h41v-15h26v-12h33v-14h43v-14h37v-22h47v-14h44v-11h40H1200V414H0Z"/>
+<path stroke="#444937" d="M42 421H1158M42 563H1158"/>""",
+        _text(42, 65, f"{data.total_contributions_52w:,} contributions", 48, lime, weight=700),
+        _text(1158, 57, period, 25, muted, "end"),
+        _terrain(days),
+        _text(42, 385, f"{streak.active_days_52w} ACTIVE DAYS", 22, muted),
+    ]
+    if peak and peak["contributionCount"]:
+        parts.append(_text(1158, 120, f'Peak  {peak["contributionCount"]:,}  /  {peak["date"]}', 23, lime, "end"))
+    stats = [
+        (42, f"{data.total_contributions_all_time:,} Total", "All-time contributions"),
+        (348, _plural(streak.current_days, "Day", "Days"), "Current streak"),
+        (608, _plural(streak.longest_days, "Day", "Days"), "Longest streak"),
+        (864, _plural(data.total_repos, "Repository", "Repositories"),
+         f"{data.public_repos} public · {data.private_repos} private"),
+    ]
+    for x, number, label in stats:
+        parts.extend([_text(x, 486, number, 36, weight=700), _text(x, 529, label, 24, muted)])
 
-    cur_streak_val = _plural(data.streak.current_days, "Day", "Days")
-    cur_streak_badge = _format_short_range(data.streak.current_start, data.streak.current_end)
-    longest_val = _plural(data.streak.longest_days, "Day", "Days")
-    longest_badge = f"{data.streak.active_days_52w:,} ACTIVE DAYS"
-    repos_val = _plural(data.total_repos, "Project", "Projects")
-    repos_badge = f"{data.public_repos} PUB · {data.private_repos} PRIV"
-
-    cards_markup = "\n".join([
-        _render_card(0, 268, "TOTAL CONTRIBUTIONS", f"{data.total_contributions_all_time:,} Total", "ALL-TIME", "#38bdf8"),
-        _render_card(286, 268, "TOTAL REPOSITORIES", repos_val, repos_badge, "#60a5fa"),
-        _render_card(572, 268, "CURRENT STREAK", cur_streak_val, cur_streak_badge, "#38bdf8"),
-        _render_card(858, 270, "LONGEST STREAK", longest_val, longest_badge, "#60a5fa"),
-    ])
-
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="100%" height="100%">
-  <!-- telemetry-hash: {data_hash} -->
-  <defs>
-    <linearGradient id="telBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b0f17"/>
-      <stop offset="100%" stop-color="#0f172a"/>
-    </linearGradient>
-    <pattern id="telGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-width="0.5" stroke-opacity="0.035"/>
-    </pattern>
-    <clipPath id="terrainClip">
-      <rect x="36" y="84" width="648" height="348" rx="14"/>
-    </clipPath>
-  </defs>
-
-  <rect x="1.5" y="1.5" width="1197" height="537" rx="16" fill="url(#telBg)" stroke="#1e293b" stroke-width="1.5"/>
-  <rect x="1.5" y="1.5" width="1197" height="537" rx="16" fill="url(#telGrid)"/>
-
-  <!-- Header -->
-  <text x="36" y="38" fill="#38bdf8" font-family="{MONO_FONT}" font-size="10.5" font-weight="700" letter-spacing="1">ENGINEERING TELEMETRY  ·  PUBLIC &amp; PRIVATE REPOSITORIES</text>
-  <text x="1164" y="38" text-anchor="end" fill="#64748b" font-family="{MONO_FONT}" font-size="9.5" font-weight="600">SYNCED {escape(synced_label_wib)}</text>
-  <text x="36" y="64" fill="#f8fafc" font-family="{SANS_FONT}" font-size="22" font-weight="800">3D Contribution Terrain &amp; True Language Distribution</text>
-
-  <!-- Left Panel: 3D Contribution Terrain Well -->
-  <rect x="36" y="84" width="648" height="348" rx="14" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
-  <text x="56" y="112" fill="#94a3b8" font-family="{MONO_FONT}" font-size="10" font-weight="600" letter-spacing="0.6">3D ISOMETRIC COMMIT TOPOGRAPHY (52-WEEK ACTIVITY)</text>
-  <g clip-path="url(#terrainClip)">
-    <g transform="translate(85, 86) scale(0.46, 0.37)">
-      <g>{terrain_markup}</g>
-    </g>
-  </g>
-  <g transform="translate(56, 404)">
-    <text x="0" y="10" fill="#64748b" font-family="{MONO_FONT}" font-size="9.5">ACTIVITY LEVEL:</text>
-    <rect x="98" y="1" width="10" height="10" rx="2" fill="#162032" stroke="#1e293b" stroke-width="0.8"/>
-    <rect x="114" y="1" width="10" height="10" rx="2" fill="#0284c7"/>
-    <rect x="130" y="1" width="10" height="10" rx="2" fill="#0ea5e9"/>
-    <rect x="146" y="1" width="10" height="10" rx="2" fill="#38bdf8"/>
-    <text x="608" y="10" text-anchor="end" fill="#38bdf8" font-family="{MONO_FONT}" font-size="10" font-weight="700">{data.total_contributions_52w:,} CONTRIBUTIONS (52W)</text>
-  </g>
-
-  <!-- Right Panel: True Language Distribution (Public + Private) -->
-  <g transform="translate(704, 84)">
-    <rect x="0" y="0" width="460" height="348" rx="14" fill="#111827" stroke="#1e293b" stroke-width="1"/>
-    <line x1="22" y1="0" x2="160" y2="0" stroke="#38bdf8" stroke-width="2"/>
-    <text x="22" y="28" fill="#38bdf8" font-family="{MONO_FONT}" font-size="10" font-weight="700" letter-spacing="0.6">TOP LANGUAGES (PUBLIC + PRIVATE REPOS)</text>
-{langs_markup}
-  </g>
-
-  <!-- Bottom Telemetry Strip (4 Equal Cards) -->
-  <g transform="translate(36, 448)">
-{cards_markup}
-  </g>
-</svg>
-'''
+    parts.append(_text(42, 616, "Language groups", 33, lime, weight=700))
+    parts.append(_text(1158, 613, "Equal weight per repository", 23, muted, "end"))
+    if not data.languages:
+        parts.append(_text(42, 706, "No language data available"))
+    for i, lang in enumerate(data.languages):
+        x, y = 42 + (i % 2)*586, 670 + (i//2)*65
+        parts.extend([
+            _text(x, y, lang.name, 25),
+            _text(x+530, y, f"{lang.percentage}%", 25, lime, "end"),
+            f'<rect x="{x}" y="{y+11}" width="530" height="8" fill="#373c2c"/>',
+            f'<rect x="{x}" y="{y+11}" width="{5.3*lang.percentage:.1f}" height="8" fill="{lime}"/>',
+        ])
+    parts.append(_text(1158, 861, f"UPDATED {synced_label_wib}", 21, muted, "end"))
+    return "\n".join(parts) + "\n</svg>\n"

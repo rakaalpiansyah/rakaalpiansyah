@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="380" viewBox="0 0 378 399" font-family="Arial,sans-serif">
+<title>Education</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .signal {animation:flash 6s ease-in-out infinite}
+  @keyframes flash {0%,30%,100%{opacity:0}13%{opacity:.6}}
+  .badge {animation:hover 4s ease-in-out infinite alternate}
+  @keyframes hover {from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+}
+</style>
+<g fill="#d2ff00" transform="translate(21 65) scale(.0195 -0.021875)"><path transform="translate(0)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(818)" d="M80 0V1600H486Q711 1600 811.5 1504.5Q912 1409 916 1190Q919 1051 920.0 926.0Q921 801 920.0 676.0Q919 551 916 412Q912 192 811.5 96.0Q711 0 486 0ZM380 264H486Q549 264 582.0 293.0Q615 322 616 376Q619 483 620.5 589.0Q622 695 622.0 801.0Q622 907 620.5 1013.5Q619 1120 616 1226Q615 1279 582.0 1307.5Q549 1336 486 1336H380Z"/>
+<path transform="translate(1810)" d="M488 -20Q263 -20 166.0 73.0Q69 166 66 382Q62 684 62.0 991.5Q62 1299 66 1600H366Q362 1399 361.5 1181.0Q361 963 362.5 745.0Q364 527 366 326Q366 277 398.0 250.5Q430 224 488 224Q547 224 577.5 250.5Q608 277 608 326Q610 527 611.5 745.0Q613 963 612.5 1181.0Q612 1399 608 1600H908Q913 1299 913.0 991.5Q913 684 908 382Q905 166 808.5 73.0Q712 -20 488 -20Z"/>
+<path transform="translate(2786)" d="M495 -20Q269 -20 173.5 73.0Q78 166 73 382Q72 465 71.0 574.0Q70 683 70.0 800.5Q70 918 71.0 1027.5Q72 1137 73 1222Q76 1405 175.5 1512.5Q275 1620 495 1620Q711 1620 808.0 1527.5Q905 1435 911 1220Q912 1187 912.0 1148.5Q912 1110 911.0 1071.5Q910 1033 909 1000H609Q610 1037 611.0 1087.5Q612 1138 612.0 1188.5Q612 1239 611 1276Q610 1324 579.5 1350.0Q549 1376 495 1376Q438 1376 406.5 1350.0Q375 1324 373 1276Q369 1171 367.5 1049.0Q366 927 366.0 800.0Q366 673 367.5 551.5Q369 430 373 326Q375 277 406.5 250.5Q438 224 495 224Q554 224 586.0 250.5Q618 277 619 326Q620 362 620.5 412.5Q621 463 620.5 513.5Q620 564 619 600H919Q921 552 921.0 491.0Q921 430 919 382Q913 166 814.5 73.0Q716 -20 495 -20Z"/>
+<path transform="translate(3768)" d="M20 0 242 1600H714L936 0H628L594 334H362L328 0ZM390 598H566L530 952L506 1336H450L426 952Z"/>
+<path transform="translate(4726)" d="M269 0V1336H12V1600H826V1336H569V0Z"/>
+<path transform="translate(5566)" d="M80 0V1600H380V0Z"/>
+<path transform="translate(6028)" d="M496 -20Q276 -20 177.5 73.0Q79 166 74 382Q72 480 71.0 586.0Q70 692 70.0 801.0Q70 910 71.0 1016.0Q72 1122 74 1220Q79 1435 177.5 1527.5Q276 1620 496 1620Q717 1620 813.0 1527.5Q909 1435 916 1220Q920 1120 922.0 1014.0Q924 908 924.0 799.5Q924 691 922.0 585.5Q920 480 916 382Q909 166 813.0 73.0Q717 -20 496 -20ZM496 224Q555 224 585.0 250.5Q615 277 616 326Q621 428 623.0 550.0Q625 672 625.0 801.0Q625 930 623.0 1052.0Q621 1174 616 1276Q615 1324 584.0 1350.0Q553 1376 496 1376Q439 1376 407.5 1350.0Q376 1324 374 1276Q370 1174 367.5 1052.0Q365 930 365.0 801.0Q365 672 367.5 550.0Q370 428 374 326Q376 277 407.5 250.5Q439 224 496 224Z"/>
+<path transform="translate(7023)" d="M80 0V1600H514L634 1090L744 264H796L740 914L716 1600H1006V0H550L430 524L348 1338H292L344 614L370 0Z"/>
+</g><g class="badge"><g transform="translate(278 24)">
+<path d="M12 20v20l22 11 22-11V20Z" fill="#8eac03"/>
+<path d="M34 51V28l22-8v20Z" fill="#526510"/>
+<path d="M0 17 34 0l34 17-34 17Z" fill="#d2ff00" stroke="#151811" stroke-width="2"/>
+<path d="M34 16 8 28v16" fill="none" stroke="#f6ffc0" stroke-width="3"/>
+<path fill="#e5ff75" d="M5 41h6v6h2v6H3v-6h2Z"/>
+<rect x="31" y="13" width="6" height="6" fill="#344012"/>
+</g></g>
+
+<path d="M25 112V302" stroke="#616f34" stroke-width="1.6"/>
+<rect x="15" y="102" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-6s"/>
+<path d="M20 107h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="117" font-size="19" font-weight="700" fill="#f2f2ec">Universitas Nasional Pasim</text>
+<text x="45" y="139" font-size="15" font-weight="400" fill="#d2ff00">Informatics Engineering · Bandung</text>
+<text x="45" y="161" font-size="16" font-weight="400" fill="#e0e4d7">Studying software and AI engineering</text>
+<text x="45" y="181" font-size="16" font-weight="400" fill="#e0e4d7">on a full programming scholarship.</text>
+<rect x="15" y="197" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-4s"/>
+<path d="M20 202h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="212" font-size="19" font-weight="700" fill="#f2f2ec">Cisco &amp; Oracle Academies</text>
+<text x="45" y="234" font-size="15" font-weight="400" fill="#d2ff00">Networking, Linux and databases</text>
+<text x="45" y="256" font-size="16" font-weight="400" fill="#e0e4d7">CCNA Introduction to Networks, Linux</text>
+<text x="45" y="276" font-size="16" font-weight="400" fill="#e0e4d7">Essentials, database design and SQL.</text>
+<rect x="15" y="292" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-2s"/>
+<path d="M20 297h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="307" font-size="19" font-weight="700" fill="#f2f2ec">Cloud training</text>
+<text x="45" y="329" font-size="15" font-weight="400" fill="#d2ff00">Courses and workshops</text>
+<text x="45" y="351" font-size="16" font-weight="400" fill="#e0e4d7">Cloud Technical Series OnBoard,</text>
+<text x="45" y="371" font-size="16" font-weight="400" fill="#e0e4d7">Alibaba Cloud and Dicoding.</text>
+</svg>

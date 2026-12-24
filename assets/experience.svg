@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="380" viewBox="0 0 378 399" font-family="Arial,sans-serif">
+<title>Experience</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .signal {animation:flash 6s ease-in-out infinite}
+  @keyframes flash {0%,30%,100%{opacity:0}13%{opacity:.6}}
+  .badge {animation:hover 4s ease-in-out infinite alternate}
+  @keyframes hover {from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+}
+</style>
+<g fill="#d2ff00" transform="translate(21 65) scale(.0195 -0.021875)"><path transform="translate(0)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(818)" d="M23 0 273 832 29 1600H323L427 1226L453 952H493L519 1226L619 1600H913L681 822L919 0H625L519 394L493 688H453L427 394L317 0Z"/>
+<path transform="translate(1762)" d="M80 0V1600H466Q690 1600 789.5 1509.5Q889 1419 896 1210Q899 1126 899.0 1054.0Q899 982 896 898Q889 690 789.5 599.0Q690 508 466 508H380V0ZM380 772H466Q529 772 561.0 801.0Q593 830 596 882Q599 931 600.0 992.5Q601 1054 600.0 1115.5Q599 1177 596 1226Q593 1279 561.0 1307.5Q529 1336 466 1336H380Z"/>
+<path transform="translate(2705)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(3523)" d="M80 0V1600H466Q690 1600 789.5 1509.5Q889 1419 896 1210Q898 1154 898.5 1112.0Q899 1070 898.5 1028.0Q898 986 896 930Q892 800 852.5 717.0Q813 634 730 590L918 0H600L448 540H380V0ZM380 804H466Q529 804 561.0 833.0Q593 862 596 914Q599 963 600.0 1016.5Q601 1070 600.0 1123.5Q599 1177 596 1226Q593 1279 561.0 1307.5Q529 1336 466 1336H380Z"/>
+<path transform="translate(4479)" d="M80 0V1600H380V0Z"/>
+<path transform="translate(4941)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(5759)" d="M80 0V1600H514L634 1090L744 264H796L740 914L716 1600H1006V0H550L430 524L348 1338H292L344 614L370 0Z"/>
+<path transform="translate(6847)" d="M495 -20Q269 -20 173.5 73.0Q78 166 73 382Q72 465 71.0 574.0Q70 683 70.0 800.5Q70 918 71.0 1027.5Q72 1137 73 1222Q76 1405 175.5 1512.5Q275 1620 495 1620Q711 1620 808.0 1527.5Q905 1435 911 1220Q912 1187 912.0 1148.5Q912 1110 911.0 1071.5Q910 1033 909 1000H609Q610 1037 611.0 1087.5Q612 1138 612.0 1188.5Q612 1239 611 1276Q610 1324 579.5 1350.0Q549 1376 495 1376Q438 1376 406.5 1350.0Q375 1324 373 1276Q369 1171 367.5 1049.0Q366 927 366.0 800.0Q366 673 367.5 551.5Q369 430 373 326Q375 277 406.5 250.5Q438 224 495 224Q554 224 586.0 250.5Q618 277 619 326Q620 362 620.5 412.5Q621 463 620.5 513.5Q620 564 619 600H919Q921 552 921.0 491.0Q921 430 919 382Q913 166 814.5 73.0Q716 -20 495 -20Z"/>
+<path transform="translate(7829)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+</g><g class="badge"><g transform="translate(285 23)">
+<path d="M16 13V4h4V0h20v4h4v9h-6V6H22v7Z" fill="#e9ff91"/>
+<path fill="#84a00b" d="M0 16h4v-4h52v4h4v34h-4v4H4v-4H0Z"/>
+<path fill="#d2ff00" d="M0 16h4v-4h52v4h4v13h-6v4H6v-4H0Z"/>
+<path fill="#303d0d" d="M0 29h6v4h48v-4h6v4h-6v4H6v-4H0Z"/>
+<path fill="#131812" d="M24 27h12v15H24Z"/><path fill="#faffd4" d="M27 30h6v8h-6Z"/>
+</g></g>
+
+<path d="M25 112V302" stroke="#616f34" stroke-width="1.6"/>
+<rect x="15" y="102" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-6s"/>
+<path d="M20 107h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="117" font-size="19" font-weight="700" fill="#f2f2ec">Sonasoft IT Services</text>
+<text x="45" y="139" font-size="15" font-weight="400" fill="#d2ff00">Backend Developer · Feb – Jun 2026</text>
+<text x="45" y="161" font-size="16" font-weight="400" fill="#e0e4d7">Built Laravel APIs for profit sharing</text>
+<text x="45" y="181" font-size="16" font-weight="400" fill="#e0e4d7">and content management.</text>
+<rect x="15" y="197" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-4s"/>
+<path d="M20 202h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="212" font-size="19" font-weight="700" fill="#f2f2ec">PT Royale Essence Indonesia</text>
+<text x="45" y="234" font-size="15" font-weight="400" fill="#d2ff00">Backend Web Developer · Internship</text>
+<text x="45" y="256" font-size="16" font-weight="400" fill="#e0e4d7">Connected payments, shipping and</text>
+<text x="45" y="276" font-size="16" font-weight="400" fill="#e0e4d7">WhatsApp alerts to the online store.</text>
+<rect x="15" y="292" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-2s"/>
+<path d="M20 297h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="307" font-size="19" font-weight="700" fill="#f2f2ec">PT Pos Indonesia</text>
+<text x="45" y="329" font-size="15" font-weight="400" fill="#d2ff00">IT Intern · Oct – Dec 2021</text>
+<text x="45" y="351" font-size="16" font-weight="400" fill="#e0e4d7">Maintained the office network and</text>
+<text x="45" y="371" font-size="16" font-weight="400" fill="#e0e4d7">managed shipment records.</text>
+</svg>

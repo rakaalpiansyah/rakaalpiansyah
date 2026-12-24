@@ -1,8 +1,8 @@
-name: Update Realtime Telemetry
+name: Update GitHub activity
 
 on:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "13,43 * * * *"
   workflow_dispatch:
   push:
     branches:
@@ -42,7 +42,7 @@ jobs:
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
 
-      - name: Generate realtime telemetry SVG
+      - name: Generate telemetry SVG
         env:
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
         run: python scripts/generate_telemetry.py
@@ -56,5 +56,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add assets/telemetry-3d.svg
-          git commit -m "chore(telemetry): update realtime 3D telemetry & streak"
+          git commit -m "chore(telemetry): update 3D telemetry & streak"
           git push

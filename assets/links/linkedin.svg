@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="184" viewBox="0 0 300 184" preserveAspectRatio="none" font-family="Arial,sans-serif">
+<title>LinkedIn</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#131b13"/><stop offset="0.23" stop-color="#24311b"/><stop offset="1" stop-color="#151f17"/></linearGradient>
+<pattern id="stars" width="157" height="109" patternUnits="userSpaceOnUse">
+<path fill="#cbdf93" opacity=".34" d="M14 59h2v2h-2zM106 80h1v1h-1zM88 21h2v2h-2zM140 35h1v1h-1zM40 103h1v1h-1z"/>
+</pattern></defs>
+<rect width="100%" height="100%" fill="url(#sky)"/>
+<rect width="100%" height="100%" fill="url(#stars)"/>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .water {animation:ripple 3s steps(5) -0.7s infinite alternate}
+  @keyframes ripple {from{opacity:.11}to{opacity:.3;transform:translateX(5px)}}
+}
+@media (max-width:140px) {
+  .icon {transform:translate(78px,20px) scale(3)}
+  text {display:none}
+}
+</style>
+<path class="water" opacity=".18" stroke="#c9eb61" stroke-width="3" d="M136 15h4 M240 90h12 M272 65h16 M204 15h16 M56 70h4 M252 145h24 M212 15h4 M244 50h12 M240 5h4 M48 65h4 M264 85h12 M208 20h20 M24 135h24 M52 20h12 M24 100h12 M20 135h8 M272 145h20 M72 25h4 M252 155h16 M244 5h24 M236 115h4 M288 130h12 M28 145h4 M264 105h16 M44 150h4 M68 100h24 M32 60h24"/>
+<g class="icon" transform="translate(102 20) scale(2)">
+  <rect x="7" y="7" width="34" height="34" rx="4" fill="#0a66c2"/>
+  <circle cx="15" cy="15" r="2.9" fill="white"/>
+  <path fill="white" d="M12.5 20h5v16h-5zM21 20h4.8v2.2c.8-1.4 2.6-2.6 5-2.6 5.1 0 6 3.2 6 7.5V36h-5v-8c0-2 0-4.2-2.7-4.2S26 26 26 28v8h-5z"/>
+</g>
+<text x="150" y="143" font-size="27" font-weight="700" fill="#f2f2ec" text-anchor="middle">LinkedIn</text>
+</svg>

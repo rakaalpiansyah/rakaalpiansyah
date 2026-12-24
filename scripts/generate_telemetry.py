@@ -33,7 +33,7 @@ query($cursor: String) {
       nodes {
         name
         isPrivate
-        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+        languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
           edges {
             size
             node {
@@ -70,7 +70,7 @@ query($cursor: String) {
       nodes {
         name
         isPrivate
-        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+        languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
           edges {
             size
             node {
@@ -223,7 +223,7 @@ def run_generation(
         if existing_hash == new_hash:
             return False
 
-    synced_label = current_wib.strftime("%b %d · %H:%M WIB").upper()
+    synced_label = current_wib.strftime("%d %b %Y · %H:%M WIB").upper()
     svg = render_telemetry_svg(data, synced_label_wib=synced_label)
     _atomic_write_utf8(output_path, svg)
     return True

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="230.48" viewBox="0 0 378 242">
+<title>AI Engineering</title>
+
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .pulse {animation:travel 3.6s linear infinite}
+  .node {animation:emit 3.6s ease-out infinite}
+  @keyframes travel {0%{stroke-dashoffset:15}100%{stroke-dashoffset:-370}}
+  @keyframes emit {0%,25%,100%{opacity:0}9%{opacity:.7}}
+}
+</style>
+<defs>
+  <radialGradient id="ball" cx=".33" cy=".23" r=".83">
+    <stop stop-color="#ffffda"/><stop offset=".5" stop-color="#d2ff00"/><stop offset="1" stop-color="#738d04"/>
+  </radialGradient>
+</defs>
+<path d="M239 50 278 25M239 50 278 51M239 50 278 77M239 50 278 103M239 50 278 129M239 79 278 25M239 79 278 51M239 79 278 77M239 79 278 103M239 79 278 129M239 108 278 25M239 108 278 51M239 108 278 77M239 108 278 103M239 108 278 129" stroke="#808e53" stroke-width=".85"/>
+<path class="pulse" style="animation-delay:-3.60s" d="M239 50 278 51" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path class="pulse" style="animation-delay:-3.47s" d="M239 79 278 77" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path class="pulse" style="animation-delay:-3.34s" d="M239 108 278 103" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path d="M278 25 317 37M278 25 317 64M278 25 317 91M278 25 317 118M278 51 317 37M278 51 317 64M278 51 317 91M278 51 317 118M278 77 317 37M278 77 317 64M278 77 317 91M278 77 317 118M278 103 317 37M278 103 317 64M278 103 317 91M278 103 317 118M278 129 317 37M278 129 317 64M278 129 317 91M278 129 317 118" stroke="#808e53" stroke-width=".85"/>
+<path class="pulse" style="animation-delay:-2.66s" d="M278 25 317 64" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path class="pulse" style="animation-delay:-2.53s" d="M278 51 317 91" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path class="pulse" style="animation-delay:-2.40s" d="M278 77 317 118" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path class="pulse" style="animation-delay:-2.27s" d="M278 103 317 37" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path class="pulse" style="animation-delay:-2.14s" d="M278 129 317 64" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path d="M317 37 356 61M317 37 356 94M317 64 356 61M317 64 356 94M317 91 356 61M317 91 356 94M317 118 356 61M317 118 356 94" stroke="#808e53" stroke-width=".85"/>
+<path class="pulse" style="animation-delay:-1.72s" d="M317 37 356 94" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path class="pulse" style="animation-delay:-1.59s" d="M317 64 356 61" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path class="pulse" style="animation-delay:-1.46s" d="M317 91 356 94" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<path class="pulse" style="animation-delay:-1.33s" d="M317 118 356 61" pathLength="85" stroke="#d2ff00" stroke-width="2" stroke-dasharray="15 370"/>
+<circle class="node" style="animation-delay:-3.60s" cx="239" cy="50" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="239" cy="50" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-3.47s" cx="239" cy="79" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="239" cy="79" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-3.34s" cx="239" cy="108" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="239" cy="108" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-2.66s" cx="278" cy="25" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="278" cy="25" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-2.53s" cx="278" cy="51" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="278" cy="51" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-2.40s" cx="278" cy="77" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="278" cy="77" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-2.27s" cx="278" cy="103" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="278" cy="103" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-2.14s" cx="278" cy="129" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="278" cy="129" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-1.72s" cx="317" cy="37" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="317" cy="37" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-1.59s" cx="317" cy="64" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="317" cy="64" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-1.46s" cx="317" cy="91" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="317" cy="91" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-1.33s" cx="317" cy="118" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="317" cy="118" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-0.78s" cx="356" cy="61" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="356" cy="61" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<circle class="node" style="animation-delay:-0.65s" cx="356" cy="94" r="10" fill="#d2ff00" opacity="0"/>
+<circle cx="356" cy="94" r="5.6" fill="url(#ball)" stroke="#202511"/>
+<g fill="#d2ff00" transform="translate(21 73) scale(.0195 -0.021875)"><path transform="translate(0)" d="M20 0 242 1600H714L936 0H628L594 334H362L328 0ZM390 598H566L530 952L506 1336H450L426 952Z"/>
+<path transform="translate(958)" d="M80 0V1600H380V0Z"/>
+</g><g fill="#f2f2ec" transform="translate(21 114) scale(.0195 -0.021875)"><path transform="translate(0)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(818)" d="M80 0V1600H514L634 1090L744 264H796L740 914L716 1600H1006V0H550L430 524L348 1338H292L344 614L370 0Z"/>
+<path transform="translate(1906)" d="M498 -20Q347 -20 256.0 20.5Q165 61 123.0 149.5Q81 238 76 382Q73 466 71.5 573.5Q70 681 70.0 795.0Q70 909 71.5 1015.0Q73 1121 76 1202Q82 1354 125.5 1446.0Q169 1538 259.5 1579.0Q350 1620 498 1620Q708 1620 804.5 1527.5Q901 1435 914 1220Q917 1174 917.0 1110.5Q917 1047 914 1000H614Q617 1056 617.0 1138.5Q617 1221 614 1276Q611 1324 581.0 1350.0Q551 1376 498 1376Q440 1376 409.5 1350.0Q379 1324 376 1276Q370 1171 367.0 1049.5Q364 928 364.0 801.0Q364 674 367.0 552.5Q370 431 376 326Q379 277 409.5 250.5Q440 224 498 224Q555 224 589.5 250.5Q624 277 628 326Q630 349 630.5 386.5Q631 424 630.5 461.5Q630 499 628 522H518V782H920Q925 691 924.0 582.5Q923 474 918 382Q908 166 810.5 73.0Q713 -20 498 -20Z"/>
+<path transform="translate(2894)" d="M80 0V1600H380V0Z"/>
+<path transform="translate(3356)" d="M80 0V1600H514L634 1090L744 264H796L740 914L716 1600H1006V0H550L430 524L348 1338H292L344 614L370 0Z"/>
+<path transform="translate(4444)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(5262)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(6080)" d="M80 0V1600H466Q690 1600 789.5 1509.5Q889 1419 896 1210Q898 1154 898.5 1112.0Q899 1070 898.5 1028.0Q898 986 896 930Q892 800 852.5 717.0Q813 634 730 590L918 0H600L448 540H380V0ZM380 804H466Q529 804 561.0 833.0Q593 862 596 914Q599 963 600.0 1016.5Q601 1070 600.0 1123.5Q599 1177 596 1226Q593 1279 561.0 1307.5Q529 1336 466 1336H380Z"/>
+<path transform="translate(7036)" d="M80 0V1600H380V0Z"/>
+<path transform="translate(7498)" d="M80 0V1600H514L634 1090L744 264H796L740 914L716 1600H1006V0H550L430 524L348 1338H292L344 614L370 0Z"/>
+<path transform="translate(8586)" d="M498 -20Q347 -20 256.0 20.5Q165 61 123.0 149.5Q81 238 76 382Q73 466 71.5 573.5Q70 681 70.0 795.0Q70 909 71.5 1015.0Q73 1121 76 1202Q82 1354 125.5 1446.0Q169 1538 259.5 1579.0Q350 1620 498 1620Q708 1620 804.5 1527.5Q901 1435 914 1220Q917 1174 917.0 1110.5Q917 1047 914 1000H614Q617 1056 617.0 1138.5Q617 1221 614 1276Q611 1324 581.0 1350.0Q551 1376 498 1376Q440 1376 409.5 1350.0Q379 1324 376 1276Q370 1171 367.0 1049.5Q364 928 364.0 801.0Q364 674 367.0 552.5Q370 431 376 326Q379 277 409.5 250.5Q440 224 498 224Q555 224 589.5 250.5Q624 277 628 326Q630 349 630.5 386.5Q631 424 630.5 461.5Q630 499 628 522H518V782H920Q925 691 924.0 582.5Q923 474 918 382Q908 166 810.5 73.0Q713 -20 498 -20Z"/>
+</g><g font-family="Arial,sans-serif" font-size="16" fill="#ecede5">
+<text x="22" y="168">I train models to spot disease in leaf photos.</text>
+<text x="22" y="192">My FastAPI service uses Whisper to turn</text>
+<text x="22" y="216">meeting audio into transcripts by speaker.</text>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>Instagram</title>
+  <radialGradient id="ig" cx=".2" cy="1" r="1.14">
+    <stop stop-color="#ffdc55"/><stop offset=".35" stop-color="#ff5826"/>
+    <stop offset=".65" stop-color="#ef1269"/><stop offset="1" stop-color="#7d35eb"/>
+  </radialGradient>
+  <rect x="7" y="7" width="34" height="34" rx="9" fill="url(#ig)"/>
+  <g stroke="white" stroke-width="2.4" fill="none">
+    <rect x="12.5" y="12.5" width="23" height="23" rx="7"/>
+    <circle cx="24" cy="24" r="5.7"/>
+  </g>
+  <circle cx="31" cy="17" r="1.6" fill="white"/>
+</svg>

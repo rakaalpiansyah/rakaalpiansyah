@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 756 100">
+<title>Pasupati Bridge</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .bus {animation:cross 24s linear infinite}
+  @keyframes cross {from{transform:translateX(-100px)}to{transform:translateX(760px)}}
+}
+</style>
+<defs>
+  <pattern id="town" width="109" height="45" patternUnits="userSpaceOnUse" y="56">
+    <path fill="#1c271a" d="M0 45V9H9V3h16v20h8V11h13v6h11V2h4V0h9v2h2v20h10V9h21v10h6v26Z"/>
+    <path stroke="#b4bd55" stroke-width="2" opacity=".6" d="M4 15h2m7-6h4m1 6h3m14 4h5m19-9h2m5 2h2m19 2h4m4 4h2"/>
+  </pattern>
+  <g id="bridge-lamp">
+    <path d="M0 69V52h7" stroke="#192013" stroke-width="2" fill="none"/>
+    <path d="M4 52h5" stroke="#f0ff99" stroke-width="2"/>
+  </g>
+</defs>
+<rect width="756" y="56" height="44" fill="url(#town)"/>
+<g stroke="#a6b759" fill="none" stroke-width="1.3">
+  <path d="M310 69 492 6 607 69M334 69 492 10 593 69M358 69 492 14 579 69M382 69 492 18 565 69M406 69 492 22 551 69M430 69 492 26 537 69M454 69 492 30 523 69"/>
+</g>
+<path d="M484 81l5-79h6l6 79Z" fill="#172017"/><path fill="#deff64" d="M490 1h4v4h-4z"/>
+<path d="M0 69H756v6H0Z" fill="#10170f"/>
+<path stroke="#9ea65d" d="M0 69H756"/>
+<path d="M0 77h756" stroke="#1c2918" stroke-width="5"/>
+<path d="M0 73H756" stroke="#abb861" stroke-dasharray="2 10"/>
+<path d="M28 85h700" stroke="#141c12" stroke-dasharray="8 70" stroke-width="16"/>
+<use href="#bridge-lamp" x="16"/><use href="#bridge-lamp" x="94"/><use href="#bridge-lamp" x="172"/>
+<use href="#bridge-lamp" x="250"/><use href="#bridge-lamp" x="328"/><use href="#bridge-lamp" x="406"/>
+<use href="#bridge-lamp" x="562"/><use href="#bridge-lamp" x="640"/><use href="#bridge-lamp" x="718"/>
+<g class="bus" transform="translate(148)" style="animation-delay:-7s">
+  <path fill="#c4e535" d="M0 68v-9h2v-2h24v2h2v9Z"/>
+  <path stroke="#172310" stroke-width="4" d="M2 61h24" stroke-dasharray="5 2"/>
+  <path stroke="#080e08" stroke-width="4" d="M4 67h4m12 0h4"/>
+  <path stroke="white" stroke-width="2" d="M26 65h3"/>
+</g>
+<path fill="#151f17" d="M0 84h756v16H0Z"/>
+</svg>

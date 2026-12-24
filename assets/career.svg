@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="756" height="573" viewBox="0 0 756 573" preserveAspectRatio="none" font-family="Arial,sans-serif">
+<title>Experience and education</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#111912"/><stop offset="0.62" stop-color="#162217"/><stop offset="0.85" stop-color="#34451e"/><stop offset="1" stop-color="#73872b"/></linearGradient>
+<pattern id="stars" width="157" height="109" patternUnits="userSpaceOnUse">
+<path fill="#cbdf93" opacity=".34" d="M14 59h2v2h-2zM106 80h1v1h-1zM88 21h2v2h-2zM140 35h1v1h-1zM40 103h1v1h-1z"/>
+</pattern></defs>
+<rect width="100%" height="100%" fill="url(#sky)"/>
+<rect width="100%" height="100%" fill="url(#stars)"/><g transform="translate(0 0)">
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .signal {animation:flash 6s ease-in-out infinite}
+  @keyframes flash {0%,30%,100%{opacity:0}13%{opacity:.6}}
+  .badge {animation:hover 4s ease-in-out infinite alternate}
+  @keyframes hover {from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+}
+</style>
+<g fill="#d2ff00" transform="translate(21 65) scale(.0195 -0.021875)"><path transform="translate(0)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(818)" d="M23 0 273 832 29 1600H323L427 1226L453 952H493L519 1226L619 1600H913L681 822L919 0H625L519 394L493 688H453L427 394L317 0Z"/>
+<path transform="translate(1762)" d="M80 0V1600H466Q690 1600 789.5 1509.5Q889 1419 896 1210Q899 1126 899.0 1054.0Q899 982 896 898Q889 690 789.5 599.0Q690 508 466 508H380V0ZM380 772H466Q529 772 561.0 801.0Q593 830 596 882Q599 931 600.0 992.5Q601 1054 600.0 1115.5Q599 1177 596 1226Q593 1279 561.0 1307.5Q529 1336 466 1336H380Z"/>
+<path transform="translate(2705)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(3523)" d="M80 0V1600H466Q690 1600 789.5 1509.5Q889 1419 896 1210Q898 1154 898.5 1112.0Q899 1070 898.5 1028.0Q898 986 896 930Q892 800 852.5 717.0Q813 634 730 590L918 0H600L448 540H380V0ZM380 804H466Q529 804 561.0 833.0Q593 862 596 914Q599 963 600.0 1016.5Q601 1070 600.0 1123.5Q599 1177 596 1226Q593 1279 561.0 1307.5Q529 1336 466 1336H380Z"/>
+<path transform="translate(4479)" d="M80 0V1600H380V0Z"/>
+<path transform="translate(4941)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(5759)" d="M80 0V1600H514L634 1090L744 264H796L740 914L716 1600H1006V0H550L430 524L348 1338H292L344 614L370 0Z"/>
+<path transform="translate(6847)" d="M495 -20Q269 -20 173.5 73.0Q78 166 73 382Q72 465 71.0 574.0Q70 683 70.0 800.5Q70 918 71.0 1027.5Q72 1137 73 1222Q76 1405 175.5 1512.5Q275 1620 495 1620Q711 1620 808.0 1527.5Q905 1435 911 1220Q912 1187 912.0 1148.5Q912 1110 911.0 1071.5Q910 1033 909 1000H609Q610 1037 611.0 1087.5Q612 1138 612.0 1188.5Q612 1239 611 1276Q610 1324 579.5 1350.0Q549 1376 495 1376Q438 1376 406.5 1350.0Q375 1324 373 1276Q369 1171 367.5 1049.0Q366 927 366.0 800.0Q366 673 367.5 551.5Q369 430 373 326Q375 277 406.5 250.5Q438 224 495 224Q554 224 586.0 250.5Q618 277 619 326Q620 362 620.5 412.5Q621 463 620.5 513.5Q620 564 619 600H919Q921 552 921.0 491.0Q921 430 919 382Q913 166 814.5 73.0Q716 -20 495 -20Z"/>
+<path transform="translate(7829)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+</g><g class="badge"><g transform="translate(285 23)">
+<path d="M16 13V4h4V0h20v4h4v9h-6V6H22v7Z" fill="#e9ff91"/>
+<path fill="#84a00b" d="M0 16h4v-4h52v4h4v34h-4v4H4v-4H0Z"/>
+<path fill="#d2ff00" d="M0 16h4v-4h52v4h4v13h-6v4H6v-4H0Z"/>
+<path fill="#303d0d" d="M0 29h6v4h48v-4h6v4h-6v4H6v-4H0Z"/>
+<path fill="#131812" d="M24 27h12v15H24Z"/><path fill="#faffd4" d="M27 30h6v8h-6Z"/>
+</g></g>
+
+<path d="M25 112V302" stroke="#616f34" stroke-width="1.6"/>
+<rect x="15" y="102" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-6s"/>
+<path d="M20 107h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="117" font-size="19" font-weight="700" fill="#f2f2ec">Sonasoft IT Services</text>
+<text x="45" y="139" font-size="15" font-weight="400" fill="#d2ff00">Backend Developer · Feb – Jun 2026</text>
+<text x="45" y="161" font-size="16" font-weight="400" fill="#e0e4d7">Built Laravel APIs for profit sharing</text>
+<text x="45" y="181" font-size="16" font-weight="400" fill="#e0e4d7">and content management.</text>
+<rect x="15" y="197" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-4s"/>
+<path d="M20 202h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="212" font-size="19" font-weight="700" fill="#f2f2ec">PT Royale Essence Indonesia</text>
+<text x="45" y="234" font-size="15" font-weight="400" fill="#d2ff00">Backend Web Developer · Internship</text>
+<text x="45" y="256" font-size="16" font-weight="400" fill="#e0e4d7">Connected payments, shipping and</text>
+<text x="45" y="276" font-size="16" font-weight="400" fill="#e0e4d7">WhatsApp alerts to the online store.</text>
+<rect x="15" y="292" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-2s"/>
+<path d="M20 297h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="307" font-size="19" font-weight="700" fill="#f2f2ec">PT Pos Indonesia</text>
+<text x="45" y="329" font-size="15" font-weight="400" fill="#d2ff00">IT Intern · Oct – Dec 2021</text>
+<text x="45" y="351" font-size="16" font-weight="400" fill="#e0e4d7">Maintained the office network and</text>
+<text x="45" y="371" font-size="16" font-weight="400" fill="#e0e4d7">managed shipment records.</text>
+</g>
+<g transform="translate(378 0)">
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .signal {animation:flash 6s ease-in-out infinite}
+  @keyframes flash {0%,30%,100%{opacity:0}13%{opacity:.6}}
+  .badge {animation:hover 4s ease-in-out infinite alternate}
+  @keyframes hover {from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+}
+</style>
+<g fill="#d2ff00" transform="translate(21 65) scale(.0195 -0.021875)"><path transform="translate(0)" d="M80 0V1600H772V1336H380V946H752V682H380V264H772V0Z"/>
+<path transform="translate(818)" d="M80 0V1600H486Q711 1600 811.5 1504.5Q912 1409 916 1190Q919 1051 920.0 926.0Q921 801 920.0 676.0Q919 551 916 412Q912 192 811.5 96.0Q711 0 486 0ZM380 264H486Q549 264 582.0 293.0Q615 322 616 376Q619 483 620.5 589.0Q622 695 622.0 801.0Q622 907 620.5 1013.5Q619 1120 616 1226Q615 1279 582.0 1307.5Q549 1336 486 1336H380Z"/>
+<path transform="translate(1810)" d="M488 -20Q263 -20 166.0 73.0Q69 166 66 382Q62 684 62.0 991.5Q62 1299 66 1600H366Q362 1399 361.5 1181.0Q361 963 362.5 745.0Q364 527 366 326Q366 277 398.0 250.5Q430 224 488 224Q547 224 577.5 250.5Q608 277 608 326Q610 527 611.5 745.0Q613 963 612.5 1181.0Q612 1399 608 1600H908Q913 1299 913.0 991.5Q913 684 908 382Q905 166 808.5 73.0Q712 -20 488 -20Z"/>
+<path transform="translate(2786)" d="M495 -20Q269 -20 173.5 73.0Q78 166 73 382Q72 465 71.0 574.0Q70 683 70.0 800.5Q70 918 71.0 1027.5Q72 1137 73 1222Q76 1405 175.5 1512.5Q275 1620 495 1620Q711 1620 808.0 1527.5Q905 1435 911 1220Q912 1187 912.0 1148.5Q912 1110 911.0 1071.5Q910 1033 909 1000H609Q610 1037 611.0 1087.5Q612 1138 612.0 1188.5Q612 1239 611 1276Q610 1324 579.5 1350.0Q549 1376 495 1376Q438 1376 406.5 1350.0Q375 1324 373 1276Q369 1171 367.5 1049.0Q366 927 366.0 800.0Q366 673 367.5 551.5Q369 430 373 326Q375 277 406.5 250.5Q438 224 495 224Q554 224 586.0 250.5Q618 277 619 326Q620 362 620.5 412.5Q621 463 620.5 513.5Q620 564 619 600H919Q921 552 921.0 491.0Q921 430 919 382Q913 166 814.5 73.0Q716 -20 495 -20Z"/>
+<path transform="translate(3768)" d="M20 0 242 1600H714L936 0H628L594 334H362L328 0ZM390 598H566L530 952L506 1336H450L426 952Z"/>
+<path transform="translate(4726)" d="M269 0V1336H12V1600H826V1336H569V0Z"/>
+<path transform="translate(5566)" d="M80 0V1600H380V0Z"/>
+<path transform="translate(6028)" d="M496 -20Q276 -20 177.5 73.0Q79 166 74 382Q72 480 71.0 586.0Q70 692 70.0 801.0Q70 910 71.0 1016.0Q72 1122 74 1220Q79 1435 177.5 1527.5Q276 1620 496 1620Q717 1620 813.0 1527.5Q909 1435 916 1220Q920 1120 922.0 1014.0Q924 908 924.0 799.5Q924 691 922.0 585.5Q920 480 916 382Q909 166 813.0 73.0Q717 -20 496 -20ZM496 224Q555 224 585.0 250.5Q615 277 616 326Q621 428 623.0 550.0Q625 672 625.0 801.0Q625 930 623.0 1052.0Q621 1174 616 1276Q615 1324 584.0 1350.0Q553 1376 496 1376Q439 1376 407.5 1350.0Q376 1324 374 1276Q370 1174 367.5 1052.0Q365 930 365.0 801.0Q365 672 367.5 550.0Q370 428 374 326Q376 277 407.5 250.5Q439 224 496 224Z"/>
+<path transform="translate(7023)" d="M80 0V1600H514L634 1090L744 264H796L740 914L716 1600H1006V0H550L430 524L348 1338H292L344 614L370 0Z"/>
+</g><g class="badge"><g transform="translate(278 24)">
+<path d="M12 20v20l22 11 22-11V20Z" fill="#8eac03"/>
+<path d="M34 51V28l22-8v20Z" fill="#526510"/>
+<path d="M0 17 34 0l34 17-34 17Z" fill="#d2ff00" stroke="#151811" stroke-width="2"/>
+<path d="M34 16 8 28v16" fill="none" stroke="#f6ffc0" stroke-width="3"/>
+<path fill="#e5ff75" d="M5 41h6v6h2v6H3v-6h2Z"/>
+<rect x="31" y="13" width="6" height="6" fill="#344012"/>
+</g></g>
+
+<path d="M25 112V302" stroke="#616f34" stroke-width="1.6"/>
+<rect x="15" y="102" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-6s"/>
+<path d="M20 107h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="117" font-size="19" font-weight="700" fill="#f2f2ec">Universitas Nasional Pasim</text>
+<text x="45" y="139" font-size="15" font-weight="400" fill="#d2ff00">Informatics Engineering · Bandung</text>
+<text x="45" y="161" font-size="16" font-weight="400" fill="#e0e4d7">Studying software and AI engineering</text>
+<text x="45" y="181" font-size="16" font-weight="400" fill="#e0e4d7">on a full programming scholarship.</text>
+<rect x="15" y="197" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-4s"/>
+<path d="M20 202h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="212" font-size="19" font-weight="700" fill="#f2f2ec">Cisco &amp; Oracle Academies</text>
+<text x="45" y="234" font-size="15" font-weight="400" fill="#d2ff00">Networking, Linux and databases</text>
+<text x="45" y="256" font-size="16" font-weight="400" fill="#e0e4d7">CCNA Introduction to Networks, Linux</text>
+<text x="45" y="276" font-size="16" font-weight="400" fill="#e0e4d7">Essentials, database design and SQL.</text>
+<rect x="15" y="292" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-2s"/>
+<path d="M20 297h10v10H20Z" fill="#d2ff00"/>
+<text x="45" y="307" font-size="19" font-weight="700" fill="#f2f2ec">Cloud training</text>
+<text x="45" y="329" font-size="15" font-weight="400" fill="#d2ff00">Courses and workshops</text>
+<text x="45" y="351" font-size="16" font-weight="400" fill="#e0e4d7">Cloud Technical Series OnBoard,</text>
+<text x="45" y="371" font-size="16" font-weight="400" fill="#e0e4d7">Alibaba Cloud and Dicoding.</text>
+</g>
+<g transform="translate(0 399) scale(1.0)">
+<path fill="#394920" d="M0 174V63h4V54h4V57h4V51h4V51h4V48h4V45h4V45h4V48h4V42h4V39h4V42h4V36h4V36h4V36h4V33h4V33h4V33h4V30h4V36h4V33h4V36h4V33h4V36h4V39h4V39h4V36h4V39h4V36h4V36h4V39h4V42h4V42h4V33h4V36h4V33h4V33h4V27h4V27h4V24h4V24h4V21h4V15h4V15h4V15h4V15h4V12h4V6h4V9h4V12h4V15h4V15h4V15h4V9h4V12h4V12h4V18h4V15h4V15h4V18h4V21h4V18h4V21h4V21h4V21h4V21h4V24h4V27h4V27h4V30h4V30h4V36h4V33h4V36h4V42h4V42h4V45h4V42h4V45h4V51h4V48h4V45h4V45h4V48h4V45h4V45h4V45h4V48h4V45h4V45h4V42h4V45h4V39h4V39h4V39h4V42h4V39h4V45h4V42h4V51h4V48h4V51h4V51h4V54h4V51h4V60h4V57h4V60h4V57h4V63h4V66h4V66h4V60h4V63h4V60h4V63h4V63h4V60h4V66h4V60h4V63h4V63h4V60h4V57h4V60h4V60h4V60h4V57h4V57h4V48h4V51h4V45h4V42h4V39h4V36h4V39h4V33h4V33h4V33h4V24h4V27h4V27h4V21h4V24h4V21h4V24h4V27h4V27h4V30h4V30h4V27h4V27h4V27h4V30h4V33h4V30h4V30h4V36h4V33h4V30h4V27h4V33h4V27h4V27h4V27h4V24h4V21h4V24h4V21h4V18h4V18h4V15h4V15h4V15h4V18h4V18h4V15h4V15h4V15h4V18h4V18h4V24h4V21h4V24h4V27h4V24h4V27h4V27h4V33h4V174Z"/>
+<path fill="#253218" d="M0 174V66h4V57h4V60h4V57h4V57h4V57h4V54h4V54h4V57h4V51h4V51h4V54h4V51h4V51h4V51h4V48h4V51h4V51h4V48h4V51h4V51h4V54h4V51h4V54h4V57h4V57h4V54h4V60h4V57h4V54h4V60h4V63h4V63h4V54h4V60h4V57h4V57h4V51h4V51h4V51h4V51h4V48h4V45h4V48h4V45h4V48h4V45h4V39h4V42h4V45h4V48h4V51h4V51h4V45h4V48h4V48h4V54h4V51h4V51h4V54h4V60h4V54h4V60h4V60h4V60h4V57h4V60h4V60h4V60h4V63h4V60h4V66h4V63h4V63h4V66h4V66h4V69h4V66h4V66h4V69h4V69h4V63h4V63h4V66h4V63h4V63h4V60h4V63h4V60h4V60h4V57h4V57h4V51h4V51h4V51h4V54h4V48h4V51h4V45h4V51h4V48h4V48h4V45h4V45h4V42h4V48h4V42h4V45h4V39h4V42h4V45h4V42h4V39h4V39h4V39h4V39h4V39h4V39h4V42h4V36h4V39h4V39h4V36h4V33h4V36h4V36h4V36h4V39h4V42h4V36h4V42h4V42h4V39h4V42h4V42h4V51h4V48h4V51h4V54h4V48h4V54h4V57h4V54h4V54h4V54h4V54h4V57h4V54h4V54h4V54h4V51h4V48h4V48h4V51h4V51h4V48h4V45h4V51h4V48h4V45h4V42h4V48h4V45h4V45h4V48h4V42h4V42h4V45h4V45h4V42h4V42h4V36h4V39h4V42h4V42h4V39h4V33h4V33h4V33h4V30h4V30h4V33h4V27h4V30h4V30h4V27h4V27h4V24h4V27h4V174Z"/>
+
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .citylights {animation:illuminate 5s steps(4) alternate infinite}
+ @keyframes illuminate {from{opacity:.42}to{opacity:.96}}
+}
+</style>
+<defs>
+  <pattern id="blocks" width="152" height="110" patternUnits="userSpaceOnUse" y="45">
+    <path fill="#1a2517" d="M0 110V38h14V17h5V7h18v10h6v34h12V27h26v8h14V20h9V9h4V0h6v9h3v11h10v35h8V41h17v69Z"/>
+    <path stroke="#394a21" stroke-width="18" stroke-dasharray="2 4" d="M29 21v43m35-30v41m46-50v39"/>
+    <path stroke="#a6b44a" stroke-width="2" d="M19 29h4m9 6h6m-20 7h7m-5 12h4m16 5h2m16-19h4m4-6h5m4 18h2m20-18h6m10-5h4m0 15h5m-14 6h4m6 12h6"/>
+  </pattern>
+  <pattern id="facade" width="13" height="23" patternUnits="userSpaceOnUse" y="104">
+    <path fill="#98aa6b" d="M0 0h13v23H0Z"/>
+    <path fill="#202917" d="M2 3h8v15H2Z"/>
+    <path fill="#f5e983" d="M3 4h2v8H3zm4 0h2v8H7z"/>
+    <path fill="#4f6639" d="M0 19h13v3H0Z"/>
+  </pattern>
+  <g id="tree">
+    <path fill="#263817" d="M-3 0v-15h-13v-5h-6v-14h5v-7h6v-6h19v5h6v5h7v17h-6v4H4V0Z"/>
+    <path fill="#141e11" d="M-4 0v-13h-14v-7h-6v-9h9v-7h9v7h9v-10h10v6h7v14h-6v6H4V0Z"/>
+    <path fill="#4c6227" d="M-19-35h4v-5h6v-5h9v3h-7v6h-6v5h-6z"/>
+  </g>
+  <g id="wing">
+    <path fill="#657643" d="M0 104h137v48H0Z"/>
+    <path fill="url(#facade)" d="M0 104h137v44H0Z"/>
+    <path fill="#1d2515" d="M-4 105v-7h8v-6h8v-7h126v20Z"/>
+    <path fill="#3e4c2b" d="M4 98h130v3H4ZM15 87h117v4H15Z"/>
+    <path fill="#aab877" d="M0 104h137v3H0Z"/>
+    <path fill="url(#facade)" d="M-12 90h51v61h-51Z"/>
+    <path fill="#1a2213" d="M-17 90v-6h6v-6h6v-5h6v-5h24v5h5v5h6v6h6v6Z"/>
+    <path fill="#bec683" d="M-12 90h51v4h-51Z"/>
+  </g>
+  <g id="streetlight">
+    <path stroke="#10170e" stroke-width="4" d="M0 0v-55"/>
+    <path fill="#10170e" d="M-8-53v-4h5v-4h6v4h5v4Z"/>
+    <path fill="#ffee86" d="M-4-53h8v8h-8Z"/>
+    <path fill="#f9ff84" opacity=".15" d="M-11-56h22v15h-22Z"/>
+  </g>
+</defs>
+<rect class="citylights" y="45" width="756" height="110" fill="url(#blocks)"/>
+<use href="#wing" x="216"/><use href="#wing" transform="translate(540) scale(-1 1)"/>
+<g transform="translate(378 0)">
+  <path fill="#c7ce96" d="M-34 150V84h10V53h48v31h10v66Z"/>
+  <path fill="#4b5634" d="M-24 54h48v6h-48zm-5 14h58v4h-58zm-6 12h70v5h-70z"/>
+  <path stroke="#212815" stroke-width="6" stroke-dasharray="5 4" d="M-20 64h42m-42 12h42"/>
+  <path stroke="#252f17" stroke-width="4" d="M0 13v24"/>
+  <path stroke="#f1f798" stroke-width="7" stroke-dasharray="2 2" d="M0 10v22"/>
+  <path fill="#1a2013" d="M-42 55v-4h10v-4h8v-4h7v-4h5v-5h6v-6H6v6h6v5h5v4h7v4h8v4h10v4Z"/>
+  <path fill="#192111" d="M-31 100h62v7h-62zm-9 16h80v4h-80zM-31 150v-24h6v-4h9v4h5v24h2v-24h5v-4h8v4h5v24h2v-24h5v-4h9v4h6v24Z"/>
+  <path fill="url(#facade)" d="M-30 84h60v17h-60Z"/>
+  <path stroke="#fff3a6" stroke-width="9" d="M-21 128v20m21-20v20m21-20v20"/>
+</g>
+<g transform="translate(0 155)">
+  <use href="#tree" x="6"/><use href="#tree" x="41"/><use href="#tree" x="75"/><use href="#tree" x="115"/><use href="#tree" x="149"/><use href="#tree" x="185"/><use href="#tree" x="228"/><use href="#tree" x="273"/>
+  <use href="#tree" x="491"/><use href="#tree" x="528"/><use href="#tree" x="565"/><use href="#tree" x="602"/><use href="#tree" x="641"/><use href="#tree" x="676"/><use href="#tree" x="715"/><use href="#tree" x="750"/>
+  <use href="#streetlight" x="97"/><use href="#streetlight" x="302"/><use href="#streetlight" x="454"/><use href="#streetlight" x="659"/>
+</g>
+<path fill="#10180f" d="M0 148h756v26H0Z"/>
+<path stroke="#48552b" stroke-width="4" d="M0 155h756"/>
+<path stroke="#98a84a" stroke-width="2" stroke-dasharray="27 22" d="M0 165h756"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>Google Play</title>
+  <clipPath id="play"><path d="M9 10Q9 5 14 7L40 21Q44 24 40 27L14 41Q9 43 9 38Z"/></clipPath>
+  <g clip-path="url(#play)">
+    <path fill="#4285f4" d="M8 4h36v40H8z"/>
+    <path fill="#34a853" d="M8 5h37v19H27z"/>
+    <path fill="#ea4335" d="M8 43h37V24H27z"/>
+    <path fill="#fbbc04" d="M27 24l10-10 10 10-10 10z"/>
+  </g>
+</svg>

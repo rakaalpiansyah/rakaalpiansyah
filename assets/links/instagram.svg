@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="184" viewBox="0 0 300 184" preserveAspectRatio="none" font-family="Arial,sans-serif">
+<title>Instagram</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#131b13"/><stop offset="0.23" stop-color="#24311b"/><stop offset="1" stop-color="#151f17"/></linearGradient>
+<pattern id="stars" width="157" height="109" patternUnits="userSpaceOnUse">
+<path fill="#cbdf93" opacity=".34" d="M14 59h2v2h-2zM106 80h1v1h-1zM88 21h2v2h-2zM140 35h1v1h-1zM40 103h1v1h-1z"/>
+</pattern></defs>
+<rect width="100%" height="100%" fill="url(#sky)"/>
+<rect width="100%" height="100%" fill="url(#stars)"/>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .water {animation:ripple 3s steps(5) -1.4s infinite alternate}
+  @keyframes ripple {from{opacity:.11}to{opacity:.3;transform:translateX(5px)}}
+}
+@media (max-width:140px) {
+  .icon {transform:translate(78px,20px) scale(3)}
+  text {display:none}
+}
+</style>
+<path class="water" opacity=".18" stroke="#c9eb61" stroke-width="3" d="M52 100h12 M228 140h8 M40 165h4 M244 115h8 M220 155h8 M28 85h20 M156 20h12 M60 75h20 M260 60h12 M68 100h16 M224 105h20 M132 25h24 M272 50h16 M232 60h8 M232 165h8 M248 65h16 M172 5h16 M68 155h12 M48 150h20 M252 115h8 M36 95h8 M32 35h4 M24 115h20 M36 120h16 M264 20h12 M32 35h16 M16 115h4 M276 50h16 M4 80h8 M288 10h8 M52 90h24 M232 55h12 M236 120h8 M212 15h4 M236 110h20 M240 135h4 M260 150h16 M280 170h20 M12 5h8"/>
+<g class="icon" transform="translate(102 20) scale(2)">
+  <radialGradient id="ig" cx=".2" cy="1" r="1.14">
+    <stop stop-color="#ffdc55"/><stop offset=".35" stop-color="#ff5826"/>
+    <stop offset=".65" stop-color="#ef1269"/><stop offset="1" stop-color="#7d35eb"/>
+  </radialGradient>
+  <rect x="7" y="7" width="34" height="34" rx="9" fill="url(#ig)"/>
+  <g stroke="white" stroke-width="2.4" fill="none">
+    <rect x="12.5" y="12.5" width="23" height="23" rx="7"/>
+    <circle cx="24" cy="24" r="5.7"/>
+  </g>
+  <circle cx="31" cy="17" r="1.6" fill="white"/>
+</g>
+<text x="150" y="143" font-size="27" font-weight="700" fill="#f2f2ec" text-anchor="middle">Instagram</text>
+</svg>

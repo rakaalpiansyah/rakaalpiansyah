@@ -1,47 +1,11 @@
 <div align="center">
-  <a href="https://rakaalpiansyah.site/">
-    <img src="assets/hero-3d.svg" width="100%" alt="Raka Alpiansyah - Software and AI Engineer 3D Matrix Banner" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://rakaalpiansyah.site/"><img src="assets/btn-portfolio.svg" width="24.2%" alt="Portfolio: rakaalpiansyah.site" /></a>
-  <a href="https://www.linkedin.com/in/rakaalpiansyah/"><img src="assets/btn-linkedin.svg" width="24.2%" alt="LinkedIn: in/rakaalpiansyah" /></a>
-  <a href="https://github.com/rakaalpiansyah/rehat-app"><img src="assets/btn-playstore.svg" width="24.2%" alt="Google Play: Rehat App" /></a>
-  <a href="https://instagram.com/vcols_"><img src="assets/btn-instagram.svg" width="24.2%" alt="Instagram: @vcols_" /></a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/architecture-3d.svg" width="100%" alt="3D System Architecture and Production Stack" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/rakaalpiansyah/rehat-app"><img src="assets/proj-1-rehat.svg" width="49.2%" alt="Rehat Mental Productivity App on Google Play" /></a>
-  <a href="https://github.com/rakaalpiansyah/Meeting-AI-Backend"><img src="assets/proj-2-meeting-ai.svg" width="49.2%" alt="Meeting AI FastAPI and Whisper Microservice" /></a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/rakaalpiansyah/agritraceChain"><img src="assets/proj-3-agritrace.svg" width="49.2%" alt="AgriTraceChain Hyperledger Fabric Consortium" /></a>
-  <a href="https://github.com/rakaalpiansyah/plantvillage-disease-detection"><img src="assets/proj-4-plantvillage.svg" width="49.2%" alt="PlantVillage AI Crop Pathology CNN and TFLite" /></a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/rakaalpiansyah/web-GreenV"><img src="assets/proj-5-greenv.svg" width="49.2%" alt="GreenV Smart Waste Management Platform" /></a>
-  <a href="https://rakaalpiansyah.site/#projects"><img src="assets/proj-6-royale.svg" width="49.2%" alt="Royale Essence and Enterprise Laravel Backends" /></a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/experience-3d.svg" width="100%" alt="Industry Experience, Education, and Technical Certifications" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/telemetry-3d.svg" width="100%" alt="3D Contribution Terrain and True Public + Private Language Distribution" />
+<a href="https://rakaalpiansyah.site/"><img align="middle" width="100%" src="assets/hero-pixel.svg" alt="Raka Alpiansyah, Software &amp; AI Engineer in Bandung, Indonesia. Visit my portfolio."></a><a
+  href="https://rakaalpiansyah.site/" title="Portfolio"><img align="middle" width="25%" src="assets/links/portfolio.svg" alt="Portfolio"></a><a
+  href="https://www.linkedin.com/in/rakaalpiansyah/" title="LinkedIn"><img align="middle" width="25%" src="assets/links/linkedin.svg" alt="LinkedIn"></a><a
+  href="https://instagram.com/vcols_/" title="Instagram"><img align="middle" width="25%" src="assets/links/instagram.svg" alt="Instagram"></a><a
+  href="https://play.google.com/store/apps/details?id=com.rakaalpiansyah.rehat_app" title="Rehat on Google Play"><img align="middle" width="25%" src="assets/links/google-play.svg" alt="Rehat on Google Play"></a><picture
+><source media="(max-width: 900px)" srcset="assets/engineering-mobile.svg"><img align="middle" width="100%" src="assets/engineering.svg" alt="Software engineering. I build Laravel APIs for online stores. I also built Rehat, a Flutter app that reminds you to take breaks between focus sessions. AI engineering. I train models to spot disease in leaf photos. My FastAPI service uses Whisper to turn meeting audio into transcripts by speaker."></picture><a
+  href="assets/telemetry-3d.svg"><img align="middle" width="100%" src="assets/telemetry-3d.svg" alt="Daily GitHub contributions, streaks, repository counts and language groups. Open the chart to zoom in."></a><a
+  href="docs/activity.md"><picture><source media="(max-width: 900px)" srcset="assets/chart-guide-mobile.svg"><img align="middle" width="100%" src="assets/chart-guide.svg" alt="How to read the activity chart"></picture></a><picture
+><source media="(max-width: 900px)" srcset="assets/career-mobile.svg"><img align="middle" width="100%" src="assets/career.svg" alt="Experience. At Sonasoft IT Services, I built Laravel APIs for profit sharing and content management from February to June 2026. At PT Royale Essence Indonesia, I integrated payments, shipping and WhatsApp notifications. At PT Pos Indonesia, I maintained office networks and managed shipment records from October to December 2021. Education and training. I study Informatics Engineering at Universitas Nasional Pasim on a full programming scholarship. Cisco Networking Academy covered CCNA Introduction to Networks and Linux Essentials. Oracle Academy covered Database Design and Programming with SQL. Other training includes Cloud Technical Series OnBoard, Alibaba Cloud and Dicoding."></picture>
 </div>

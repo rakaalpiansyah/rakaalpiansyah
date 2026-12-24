@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 756 174">
+<title>Gedung Sate at dusk</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .citylights {animation:illuminate 5s steps(4) alternate infinite}
+ @keyframes illuminate {from{opacity:.42}to{opacity:.96}}
+}
+</style>
+<defs>
+  <pattern id="blocks" width="152" height="110" patternUnits="userSpaceOnUse" y="45">
+    <path fill="#1a2517" d="M0 110V38h14V17h5V7h18v10h6v34h12V27h26v8h14V20h9V9h4V0h6v9h3v11h10v35h8V41h17v69Z"/>
+    <path stroke="#394a21" stroke-width="18" stroke-dasharray="2 4" d="M29 21v43m35-30v41m46-50v39"/>
+    <path stroke="#a6b44a" stroke-width="2" d="M19 29h4m9 6h6m-20 7h7m-5 12h4m16 5h2m16-19h4m4-6h5m4 18h2m20-18h6m10-5h4m0 15h5m-14 6h4m6 12h6"/>
+  </pattern>
+  <pattern id="facade" width="13" height="23" patternUnits="userSpaceOnUse" y="104">
+    <path fill="#98aa6b" d="M0 0h13v23H0Z"/>
+    <path fill="#202917" d="M2 3h8v15H2Z"/>
+    <path fill="#f5e983" d="M3 4h2v8H3zm4 0h2v8H7z"/>
+    <path fill="#4f6639" d="M0 19h13v3H0Z"/>
+  </pattern>
+  <g id="tree">
+    <path fill="#263817" d="M-3 0v-15h-13v-5h-6v-14h5v-7h6v-6h19v5h6v5h7v17h-6v4H4V0Z"/>
+    <path fill="#141e11" d="M-4 0v-13h-14v-7h-6v-9h9v-7h9v7h9v-10h10v6h7v14h-6v6H4V0Z"/>
+    <path fill="#4c6227" d="M-19-35h4v-5h6v-5h9v3h-7v6h-6v5h-6z"/>
+  </g>
+  <g id="wing">
+    <path fill="#657643" d="M0 104h137v48H0Z"/>
+    <path fill="url(#facade)" d="M0 104h137v44H0Z"/>
+    <path fill="#1d2515" d="M-4 105v-7h8v-6h8v-7h126v20Z"/>
+    <path fill="#3e4c2b" d="M4 98h130v3H4ZM15 87h117v4H15Z"/>
+    <path fill="#aab877" d="M0 104h137v3H0Z"/>
+    <path fill="url(#facade)" d="M-12 90h51v61h-51Z"/>
+    <path fill="#1a2213" d="M-17 90v-6h6v-6h6v-5h6v-5h24v5h5v5h6v6h6v6Z"/>
+    <path fill="#bec683" d="M-12 90h51v4h-51Z"/>
+  </g>
+  <g id="streetlight">
+    <path stroke="#10170e" stroke-width="4" d="M0 0v-55"/>
+    <path fill="#10170e" d="M-8-53v-4h5v-4h6v4h5v4Z"/>
+    <path fill="#ffee86" d="M-4-53h8v8h-8Z"/>
+    <path fill="#f9ff84" opacity=".15" d="M-11-56h22v15h-22Z"/>
+  </g>
+</defs>
+<rect class="citylights" y="45" width="756" height="110" fill="url(#blocks)"/>
+<use href="#wing" x="216"/><use href="#wing" transform="translate(540) scale(-1 1)"/>
+<g transform="translate(378 0)">
+  <path fill="#c7ce96" d="M-34 150V84h10V53h48v31h10v66Z"/>
+  <path fill="#4b5634" d="M-24 54h48v6h-48zm-5 14h58v4h-58zm-6 12h70v5h-70z"/>
+  <path stroke="#212815" stroke-width="6" stroke-dasharray="5 4" d="M-20 64h42m-42 12h42"/>
+  <path stroke="#252f17" stroke-width="4" d="M0 13v24"/>
+  <path stroke="#f1f798" stroke-width="7" stroke-dasharray="2 2" d="M0 10v22"/>
+  <path fill="#1a2013" d="M-42 55v-4h10v-4h8v-4h7v-4h5v-5h6v-6H6v6h6v5h5v4h7v4h8v4h10v4Z"/>
+  <path fill="#192111" d="M-31 100h62v7h-62zm-9 16h80v4h-80zM-31 150v-24h6v-4h9v4h5v24h2v-24h5v-4h8v4h5v24h2v-24h5v-4h9v4h6v24Z"/>
+  <path fill="url(#facade)" d="M-30 84h60v17h-60Z"/>
+  <path stroke="#fff3a6" stroke-width="9" d="M-21 128v20m21-20v20m21-20v20"/>
+</g>
+<g transform="translate(0 155)">
+  <use href="#tree" x="6"/><use href="#tree" x="41"/><use href="#tree" x="75"/><use href="#tree" x="115"/><use href="#tree" x="149"/><use href="#tree" x="185"/><use href="#tree" x="228"/><use href="#tree" x="273"/>
+  <use href="#tree" x="491"/><use href="#tree" x="528"/><use href="#tree" x="565"/><use href="#tree" x="602"/><use href="#tree" x="641"/><use href="#tree" x="676"/><use href="#tree" x="715"/><use href="#tree" x="750"/>
+  <use href="#streetlight" x="97"/><use href="#streetlight" x="302"/><use href="#streetlight" x="454"/><use href="#streetlight" x="659"/>
+</g>
+<path fill="#10180f" d="M0 148h756v26H0Z"/>
+<path stroke="#48552b" stroke-width="4" d="M0 155h756"/>
+<path stroke="#98a84a" stroke-width="2" stroke-dasharray="27 22" d="M0 165h756"/>
+</svg>

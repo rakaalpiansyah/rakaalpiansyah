@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="756" height="62" viewBox="0 0 756 62" preserveAspectRatio="none">
+<title>How to read the activity chart</title>
+<rect width="756" height="62" fill="#111912"/>
+<path d="M22 31H238M518 31H734" stroke="#4d6031"/>
+<g font-family="Arial,sans-serif" font-size="18" fill="#e5eccb">
+  <text x="299" y="37">How to read the chart</text>
+  <path d="M259 40v-9h5v9zm8 0V21h5v19zm8 0V26h5v14z" fill="#d2ff00"/>
+  <path d="M485 37l13-13m-12 0h12v12" stroke="#d2ff00" stroke-width="2" fill="none"/>
+</g>
+</svg>

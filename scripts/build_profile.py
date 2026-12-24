@@ -85,7 +85,7 @@ def panorama(name, columns, height, mobile):
     width = 378 if mobile else 756
     rows = 2 if mobile else 1
     bottom = height * rows
-    career = name == "career"
+    career = name == "experience-education"
     if career:
         content = sky([(0, "111912"), (.62, "162217"), (.85, "34451e"), (1, "73872b")])
     else:
@@ -113,7 +113,7 @@ def build():
     links()
     for stacked in (False, True):
         panorama("engineering", ["software-engineering", "ai-engineering"], 242, stacked)
-        panorama("career", ["experience", "education"], 399, stacked)
+        panorama("experience-education", ["experience", "education"], 399, stacked)
 
 
 if __name__ == "__main__":

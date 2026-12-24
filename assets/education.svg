@@ -29,10 +29,10 @@
 <path d="M25 112V302" stroke="#616f34" stroke-width="1.6"/>
 <rect x="15" y="102" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-6s"/>
 <path d="M20 107h10v10H20Z" fill="#d2ff00"/>
-<text x="45" y="117" font-size="19" font-weight="700" fill="#f2f2ec">Universitas Nasional Pasim</text>
-<text x="45" y="139" font-size="15" font-weight="400" fill="#d2ff00">Informatics Engineering · Bandung</text>
-<text x="45" y="161" font-size="16" font-weight="400" fill="#e0e4d7">Studying software and AI engineering</text>
-<text x="45" y="181" font-size="16" font-weight="400" fill="#e0e4d7">on a full programming scholarship.</text>
+<text x="45" y="117" font-size="18" font-weight="700" fill="#f2f2ec">UIN Sunan Gunung Djati Bandung</text>
+<text x="45" y="139" font-size="15" font-weight="400" fill="#d2ff00">Informatics Engineering</text>
+<text x="45" y="161" font-size="16" font-weight="400" fill="#e0e4d7">My projects focus on backend systems,</text>
+<text x="45" y="181" font-size="16" font-weight="400" fill="#e0e4d7">mobile apps and applied AI.</text>
 <rect x="15" y="197" width="20" height="20" fill="#a5c629" class="signal" opacity="0" style="animation-delay:-4s"/>
 <path d="M20 202h10v10H20Z" fill="#d2ff00"/>
 <text x="45" y="212" font-size="19" font-weight="700" fill="#f2f2ec">Cisco &amp; Oracle Academies</text>

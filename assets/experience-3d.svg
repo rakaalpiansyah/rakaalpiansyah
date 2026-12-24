@@ -54,11 +54,9 @@
     <g transform="translate(0, 46)">
       <rect x="0" y="0" width="550" height="78" rx="12" fill="#111827" stroke="#1e293b" stroke-width="1"/>
       <line x1="18" y1="0" x2="120" y2="0" stroke="#38bdf8" stroke-width="2"/>
-      <text x="20" y="24" fill="#f8fafc" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Universitas Nasional Pasim  ·  Informatics Engineering</text>
-      <rect x="424" y="8" width="110" height="22" rx="6" fill="#0b0f17" stroke="#1e293b" stroke-width="1"/>
-      <text x="479" y="23" text-anchor="middle" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="9.5" font-weight="700">GPA 3.82 / 4.00</text>
-      <text x="20" y="46" fill="#94a3b8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="400">Full Programming Scholarship recipient in Bandung, Indonesia. Focused on</text>
-      <text x="20" y="64" fill="#94a3b8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="400">distributed backend architecture, mobile engineering, and applied machine learning.</text>
+      <text x="20" y="24" fill="#f8fafc" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">UIN Sunan Gunung Djati Bandung  ·  Informatics Engineering</text>
+      <text x="20" y="46" fill="#94a3b8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="400">My work focuses on backend architecture,</text>
+      <text x="20" y="64" fill="#94a3b8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="400">mobile engineering and applied machine learning.</text>
     </g>
 
     <!-- Card 2: National Award -->
